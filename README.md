@@ -6,13 +6,13 @@
 
 ## Live Sites
 
-| Site                     | URL                                                                                                     | Purpose                                                  |
-| ------------------------ | ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| **Neft Hub**             | [neft-teacher-app-library.pages.dev](https://neft-teacher-app-library.pages.dev)                        | Central student app library and landing page             |
-| **Classroom Activities** | [neft-classroom-html-activities.pages.dev](https://neft-classroom-html-activities.pages.dev)            | All math, ESOL, and classroom activities in one place    |
-| **Neft Teacher**         | [eduwonderlab.vercel.app](https://eduwonderlab.vercel.app)                                              | Lesson plan and notebook generation                      |
-| **Data Studio**          | [data-studio-3cb.pages.dev](https://data-studio-3cb.pages.dev)                                          | Classroom data analysis and visualization                |
-| **Lesson Forms**         | [baltimoreteacher1.github.io/Baltimoreteacher1](https://baltimoreteacher1.github.io/Baltimoreteacher1/) | Notes, Practice, and Quiz Google Forms for all 74 lessons |
+| Site                     | URL                                                                                                   | Purpose                                                   |
+| ------------------------ | ----------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| **Neft Hub**             | [neft-teacher-app-library.pages.dev](https://neft-teacher-app-library.pages.dev)                      | Central student app library and landing page              |
+| **Classroom Activities** | [neft-classroom-html-activities.pages.dev](https://neft-classroom-html-activities.pages.dev)          | All math, ESOL, and classroom activities in one place     |
+| **Neft Teacher**         | [eduwonderlab.vercel.app](https://eduwonderlab.vercel.app)                                            | Lesson plan and notebook generation                       |
+| **Data Studio**          | [eduwonderlab.com/math/statistics/data-studio](https://eduwonderlab.com/math/statistics/data-studio/) | Classroom data analysis and visualization                 |
+| **Lesson Forms**         | [eduwonderlab.vercel.app/google-forms](https://eduwonderlab.vercel.app/google-forms/)                 | Notes, Practice, and Quiz Google Forms for all 74 lessons |
 
 ---
 
